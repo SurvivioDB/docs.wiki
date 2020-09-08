@@ -4,7 +4,7 @@ event.name
 event.time
 event.desc
 
-players
+players\n
 players.na
 players.sa
 players.eu
