@@ -1,4 +1,4 @@
-SOON.TM :) - These variables are for the surviv.io StatsBot.
+SOON.TM :) - These variables are for the surviv.io StatsBot. These docs are WIP, will format and make them look pretty in future.
 
 s.updater add <channel|role> Event: {event.name}: {event.time}  
 s.updater add <channel|role> Members: {server.members.online.size}/{server.members.size}
