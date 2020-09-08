@@ -28,7 +28,7 @@ countdown.time24
 countdown.date  
 countdown.end  
 
-time - ex time toronto
+time - ex time toronto  
 time24  
 time.date  
 time24.date  
