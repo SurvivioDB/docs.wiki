@@ -1,5 +1,8 @@
-SOON.TM :) 
-There is some variables that take an arg.
+SOON.TM :) - These variables are for the surviv.io StatsBot.
+
+s.updater add <channel|role> Event: {event.name}: {event.time}
+s.updater add <channel|role> Members: {server.members.online.size}/{server.members.size}
+
 
 {event.name}  
 {event.time}  
