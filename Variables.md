@@ -15,7 +15,7 @@ players.kr
 topic.question  
 
 // sub time variables can be interchanged countdown.date.end.time e.t.c or date.time  
-countdown - ex countdown in 12 hour ex2 countdown next week 3pm toronto
+countdown - ex countdown in 12 hour ex2 countdown next week 3pm toronto  
 countdown.end.date.time  
 countdown.end.date.time24  
 countdown.date.time  
