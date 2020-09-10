@@ -1,7 +1,7 @@
 SOON.TM :) - These variables are for the surviv.io StatsBot. These docs are WIP, will format and make them look pretty in future.
 
-s.updater add <channel|role> Event: {event.name}: {event.time}  
-s.updater add <channel|role> Members: {server.members.online.size}/{server.members.size}
+s.updater add <name|topic> <channel|role> Event: {event.name}: {event.time}  
+s.updater add <name|topic> <channel|role> Members: {server.members.online.size}/{server.members.size}
 
 You can group variables together to either be added together or randomize if there is a variable string in group:  
 numbers: {server.humans.size server.robots.size} - adds humans and robots together since all variables are numbers 
