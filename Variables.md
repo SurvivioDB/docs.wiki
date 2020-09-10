@@ -11,12 +11,12 @@ strings: {server.human.size event.name} - by default it will cycle through in or
 {event.time}  
 {event.desc} 
 
-{season}
-{season.date}
-{season.time}
-{season.time24}
-{season.date.time}
-{season.date.time24}
+{season}  
+{season.date}  
+{season.time}  
+{season.time24}  
+{season.date.time}  
+{season.date.time24}  
 
 {players}  
 {players.na}   
