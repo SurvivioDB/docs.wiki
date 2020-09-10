@@ -107,17 +107,17 @@ strings: {server.human.size event.name} - by default it will cycle through in or
 {server.role.\<roleID\>.humans.size}  
 {server.role.\<roleID\>.robots.size}  
 
-{server.member.<memberID>.mention}  
-{server.member.<memberID>.id}  
-{server.member.<memberID>.username}  
-{server.member.<memberID>.nickname}  
-{server.member.<memberID>.tag}  
-{server.member.<memberID>.avatar}  
-{server.member.<memberID>.roles.size}  
-{server.member.<memberID>.created}  
-{server.member.<memberID>.created.ago}  
-{server.member.<memberID>.joined}  
-{server.member.<memberID>.joined.ago}  
+{server.member.\<memberID\>.mention}  
+{server.member.\<memberID\>.id}  
+{server.member.\<memberID\>.username}  
+{server.member.\<memberID\>.nickname}  
+{server.member.\<memberID\>.tag}  
+{server.member.\<memberID\>.avatar}  
+{server.member.\<memberID\>.roles.size}  
+{server.member.\<memberID\>.created}  
+{server.member.\<memberID\>.created.ago}  
+{server.member.\<memberID\>.joined}  
+{server.member.\<memberID\>.joined.ago}  
 
 {server.members.size}  
 {server.members.online.size}  
