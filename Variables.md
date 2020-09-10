@@ -11,6 +11,13 @@ strings: {server.human.size event.name} - by default it will cycle through in or
 {event.time}  
 {event.desc} 
 
+{season}
+{season.date}
+{season.time}
+{season.time24}
+{season.date.time}
+{season.date.time24}
+
 {players}  
 {players.na}   
 {players.sa}  
@@ -93,12 +100,12 @@ strings: {server.human.size event.name} - by default it will cycle through in or
 
 {server.role.<roleID>.mention}  
 {server.role.<roleID>.id}  
-{server.role.<roleID>.name}  
-{server.role.<roleID>.created}  
-{server.role.<roleID>.created.ago}  
-{server.role.<roleID>.members.size}  
-{server.role.<roleID>.humans.size}  
-{server.role.<roleID>.robots.size}  
+{server.role.\<roleID\>.name}  
+{server.role.\<roleID\>.created}  
+{server.role.\<roleID\>.created.ago}  
+{server.role.\<roleID\>.members.size}  
+{server.role.\<roleID\>.humans.size}  
+{server.role.\<roleID\>.robots.size}  
 
 {server.member.<memberID>.mention}  
 {server.member.<memberID>.id}  
