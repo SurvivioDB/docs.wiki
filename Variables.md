@@ -88,18 +88,18 @@ strings: {server.human.size event.name} - by default it will cycle through in or
 {server.channels.voice.size}  
 {server.channels.category.size}  
 
-{server.channel.<channelID>.mention}  
-{server.channel.<channelID>.name}  
-{server.channel.<channelID>.id}  
-{server.channel.<channelID>.created}  
-{server.channel.<channelID>.created.ago}  
-{server.channel.<channelID>.bitrate}  
-{server.channel.<channelID>.members.size}  
-{server.channel.<channelID>.humans.size}  
-{server.channel.<channelID>.robots.size}  
+{server.channel.\<channelID\>.mention}  
+{server.channel.\<channelID\>.name}  
+{server.channel.\<channelID\>.id}  
+{server.channel.\<channelID\>.created}  
+{server.channel.\<channelID\>.created.ago}  
+{server.channel.\<channelID\>.bitrate}  
+{server.channel.\<channelID\>.members.size}  
+{server.channel.\<channelID\>.humans.size}  
+{server.channel.\<channelID\>.robots.size}  
 
-{server.role.<roleID>.mention}  
-{server.role.<roleID>.id}  
+{server.role.\<roleID\>.mention}  
+{server.role.\<roleID\>.id}  
 {server.role.\<roleID\>.name}  
 {server.role.\<roleID\>.created}  
 {server.role.\<roleID\>.created.ago}  
