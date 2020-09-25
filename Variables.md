@@ -6,7 +6,12 @@ s.updater add <name|topic> <channel|role> Members: {server.members.online.size}/
 You can group variables together to either be added together or randomize if there is a variable string in group:  
 numbers: {server.humans.size server.robots.size} - adds humans and robots together since all variables are numbers 
 strings: {server.human.size event.name} - by default it will cycle through in order, you can make it randomized with --random  
- 
+
+{server.channel.\<channelID\>.chatters.messages} - total messages in channel today
+{server.channel.\<channelID\>.chatters.messages.rate} - messages per 5 minutes ie MPM
+{server.channel.\<channelID\>.chatters.today} - total unique users in the chat today
+{server.channel.\<channelID\>.chatters.recent} - total unique users in the chat recently within past 15 minutes
+
 {event.name}  
 {event.time}  
 {event.desc} 
