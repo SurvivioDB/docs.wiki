@@ -8,9 +8,11 @@ numbers: {server.humans.size server.robots.size} - adds humans and robots togeth
 strings: {server.human.size event.name} - by default it will cycle through in order, you can make it randomized with --random  
 
 {server.channel.\<channelID\>.chatters.messages} - total messages in channel today  
+{server.channel.\<channelID\>.chatters.messages} - total messages in channel today  
 {server.channel.\<channelID\>.chatters.messages.rate} - messages per 5 minutes ie MPM  
 {server.channel.\<channelID\>.chatters.today} - total unique users in the chat today  
 {server.channel.\<channelID\>.chatters.recent} - total unique users in the chat recently within past 15 minutes  
+{server.channel.\<channelID\>.chatters.hot} - adds 🔥 to channel(or w/e variable was used) when chatters.recent is greater than or equal to 15  
 
 {event.name}  
 {event.time}  
