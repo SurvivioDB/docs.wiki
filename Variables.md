@@ -12,7 +12,7 @@ strings: {server.human.size event.name} - by default it will cycle through in or
 {server.channel.\<channelID\>.chatters.messages.rate} - messages per updater interval(what is set with --interval when first setting channel/role up) ie MPM  
 {server.channel.\<channelID\>.chatters.today} - total unique users in the chat today  
 {server.channel.\<channelID\>.chatters.recent} - total unique users in the chat recently within past 15 minutes  
-{server.channel.\<channelID\>.chatters.hot} - adds 🔥 to channel(or w/e variable was used) when chatters.recent is greater than or equal to 15  
+{server.channel.\<channelID\>.chatters.hot} - adds 🔥 to channel(or w/e type was used) when chatters.recent is greater than or equal to 15 and rate is greater than 50.  
 
 {event.name}  
 {event.time}  
