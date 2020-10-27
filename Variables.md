@@ -14,23 +14,22 @@ strings: {server.human.size event.name} - by default it will cycle through in or
 {server.channel.\<channelID\>.chatters.recent} - total unique users in the chat recently within past 15 minutes  
 {server.channel.\<channelID\>.chatters.hot} - adds 🔥 to channel(or w/e type was used) when chatters.recent is greater than or equal to 15 and rate is greater than 50.  
 
-{event.name}  
-{event.time}  
-{event.desc} 
-
-{season}  
-{season.date}  
-{season.time}  
-{season.time24}  
-{season.date.time}  
-{season.date.time24}  
-
-{players}  
-{players.na}   
-{players.sa}  
-{players.eu}  
-{players.as}  
-{players.kr}  
+{survivio.version}  
+{survivio.event.name}  
+{survivio.event.time}  
+{survivio.event.desc} 
+{survivio.season}  
+{survivio.season.date}  
+{survivio.season.time}  
+{survivio.season.time24}  
+{survivio.season.date.time}  
+{survivio.season.date.time24}  
+{survivio.players}  
+{survivio.players.na}   
+{survivio.players.sa}  
+{survivio.players.eu}  
+{survivio.players.as}  
+{survivio.players.kr}  
 
 {topic.question}  
 {topic.advice}  
