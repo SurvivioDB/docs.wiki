@@ -33,8 +33,8 @@ strings: {server.human.size event.name} - by default it will cycle through in or
 
 {topic.question}  
 {topic.advice}  
-{topic.survivio.trivia}  
-{topic.survivio.tips}  
+{topic.survivio.question}  
+{topic.survivio.tip}  
 {topic.survivio.lore}  
 
 {covid.global.recovered.new}  
