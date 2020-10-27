@@ -33,6 +33,14 @@ strings: {server.human.size event.name} - by default it will cycle through in or
 {players.kr}  
 
 {topic.question}  
+{topic.advice}  
+
+{covid.global.recovered.new}  
+{covid.global.recovered.total}  
+{covid.global.deaths.new}  
+{covid.global.deaths.total}  
+{covid.global.confirmed.new}  
+{covid.global.confirmed.total}  
 
 {string} - ex {string i like hotpockets string they are delicious}  
 // sub time variables can be interchanged countdown.date.end.time e.t.c or date.time  
