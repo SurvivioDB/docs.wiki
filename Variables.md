@@ -17,7 +17,7 @@ strings: {server.human.size event.name} - by default it will cycle through in or
 {survivio.version}  
 {survivio.event.name}  
 {survivio.event.time}  
-{survivio.event.desc} 
+{survivio.event.desc}  
 {survivio.season}  
 {survivio.season.date}  
 {survivio.season.time}  
