@@ -37,6 +37,8 @@ strings: {server.human.size event.name} - by default it will cycle through in or
 {topic.survivio.tip}  
 {topic.survivio.lore}  
 
+{color red} - {var.color red var.color blue var.color orange} works for roles only, allows to change the color of the role, can use multiple to randomize  
+
 {covid.total.confirmed}  
 {covid.total.recovered}  
 {covid.total.critical}  
