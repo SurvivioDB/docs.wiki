@@ -39,12 +39,10 @@ strings: {server.human.size event.name} - by default it will cycle through in or
 
 {color red} - {var.color red var.color blue var.color orange} works for roles only, allows to change the color of the role, can use multiple to randomize  
 
-{covid.total.confirmed}  
-{covid.total.recovered}  
-{covid.total.critical}  
-{covid.total.deaths}  
-{covid.total.lastChange}  
-{covid.total.lastUpdate}  
+{covid.confirmed}  
+{covid.recovered}  
+{covid.deaths}  
+{covid.lastupdated}  
 
 {string} - ex {string i like hotpockets string they are delicious}  
 // sub time variables can be interchanged countdown.date.end.time e.t.c or date.time  
